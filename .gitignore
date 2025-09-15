@@ -1,0 +1,96 @@
+# Dependencies
+node_modules/
+*/node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+server/.env
+client/.env
+
+# Production builds
+build/
+dist/
+client/build/
+client/dist/
+server/build/
+server/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Database files
+*.sqlite
+*.db
+*.mongodb
+
+# Uploads and media
+uploads/
+media/
+public/uploads/
+
+# IDE and Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Package manager files (choose based on your preference)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Testing and coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Local development
+.vercel/
+.netlify/
+
+# API keys and secrets
+secrets.json
+config/secrets.js
+
+# Session files
+sessions/
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Qodo AI
+.qodo/
